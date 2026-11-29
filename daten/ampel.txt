@@ -16,7 +16,7 @@
 Hinweis:
 
 # --- 24-h-Intensivpflege-WG ---
-Intensivpflege-WG: gruen
+Intensivpflege-WG: gelb
 WG-Hinweis:
 
 # --- Ambulante Versorgung nach Gebiet ---
