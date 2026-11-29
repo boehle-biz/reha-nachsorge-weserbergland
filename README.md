@@ -25,10 +25,10 @@ Nach ca. 1–2 Minuten ist die Ampel auf https://reha-nachsorge-weserbergland.de
 
 ---
 
-## 📄 Anmeldebogen hochladen
+## 📄 Anmeldebogen
 
-Datei als `anmeldebogen.pdf` in den Ordner `downloads/` hochladen (*Add file → Upload files*).
-Solange die Datei fehlt, zeigt die Seite „Anmeldebogen gern auf Anfrage per Fax“.
+Liegt unter `downloads/anmeldebogen.pdf`. Neue Fassung? Einfach eine Datei mit genau diesem Namen hochladen (*Add file → Upload files*) – sie ersetzt die alte.
+Fehlt die Datei, zeigt die Seite automatisch „Anmeldebogen gern auf Anfrage per Fax“.
 
 ---
 
@@ -57,7 +57,8 @@ Bestehende A-/AAAA-Einträge für `@` (Parkseite des Anbieters) vorher löschen.
 
 - [ ] Impressum: gelb markierte Stellen ergänzen (Registergericht Fachpflegedienst, USt-ID)
 - [ ] Datenschutz: DSB eintragen, Text vom Datenschutzbeauftragten prüfen lassen
-- [ ] Logos ergänzen (Ordner `assets/`), Anmeldebogen-PDF hochladen
+- [ ] Logos ergänzen (Ordner `assets/`)
+- [ ] Einverständnis-/Schweigepflicht-Text im Anmeldebogen vom Datenschutzbeauftragten prüfen lassen
 - [ ] Ampel mit echten Werten füllen
 - [ ] QR-Codes auf den Flyern auf die neue Domain umstellen, Links von deboer-pflegedienst.de und Fachpflegedienst-Website setzen
 
