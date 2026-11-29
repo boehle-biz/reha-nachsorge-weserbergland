@@ -152,3 +152,8 @@ address { font-style: normal; }
 .fuss-logos { display: flex; gap: 1.5rem; align-items: center; width: 100%; margin-bottom: .5rem; }
 .fuss-logos img { height: 48px; width: auto; }
 a[href^="tel:"] { white-space: nowrap; }
+
+/* Ampel Intensivpflege-WG */
+.wg-zeile { display: flex; align-items: center; gap: 1rem; font-size: 1.15rem; }
+.wg-zeile span:not(.punkt) { font-size: 1rem; color: var(--text-leise); }
+.punkt.gross { width: 34px; height: 34px; margin: 0; flex: none; }

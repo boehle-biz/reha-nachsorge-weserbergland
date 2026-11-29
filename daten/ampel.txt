@@ -1,22 +1,25 @@
 # ===========================================================
 #  KAPAZITÄTS-AMPEL – Reha-Nachsorge „Gut zurück nach Hause“
 # ===========================================================
-#  So pflegen Sie die Ampel:
-#  1. "Stand:" auf das heutige Datum setzen (TT.MM.JJJJ)
-#  2. Hinter jeder Leistung eine Farbe eintragen:
+#  Nur ändern, wenn sich etwas ändert:
 #       gruen = freie Kapazität
 #       gelb  = begrenzt, bitte kurz anrufen
 #       rot   = derzeit keine Aufnahme möglich
-#  3. Unten auf "Commit changes" tippen – fertig.
-#     Die Website zeigt die Änderung nach ca. 1–2 Minuten.
+#  Danach unten auf "Commit changes" tippen – fertig.
+#  Das Datum („Unverändert seit …“) setzt die Website automatisch.
+#  Die Änderung ist nach ca. 1–2 Minuten online.
 #
 #  Zeilen mit # werden ignoriert.
-#  "Hinweis:" ist freiwillig (z. B. Feiertage) – leer lassen = kein Hinweis.
+#  "Hinweis:" und "WG-Hinweis:" sind freiwillig – leer lassen = kein Hinweis.
 # ===========================================================
 
-Stand: 29.11.2026
 Hinweis:
 
+# --- 24-h-Intensivpflege-WG ---
+Intensivpflege-WG: gruen
+WG-Hinweis:
+
+# --- Ambulante Versorgung nach Gebiet ---
 [Bevern / Holzminden]
 Grundpflege: gruen
 Behandlungspflege: gruen

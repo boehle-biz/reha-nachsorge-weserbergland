@@ -5,23 +5,22 @@ Reine HTML-Seite, gehostet kostenlos über GitHub Pages. Kein CMS, keine Cookies
 
 ---
 
-## 🚦 Ampel pflegen (am Handy, ca. 1 Minute)
+## 🚦 Ampel pflegen – nur wenn sich etwas ändert
 
 1. Diesen Link öffnen (als Lesezeichen / auf dem Home-Bildschirm speichern):
    **https://github.com/boehle-biz/reha-nachsorge-weserbergland/edit/main/daten/ampel.txt**
-2. `Stand:` auf das heutige Datum setzen, z. B. `Stand: 02.12.2026`
-3. Farben ändern: `gruen`, `gelb` oder `rot`
-4. Unten auf **Commit changes** tippen → nochmals **Commit changes**.
+2. Farbe ändern: `gruen`, `gelb` oder `rot`
+3. Unten auf **Commit changes** tippen → nochmals **Commit changes**.
 
 Nach ca. 1–2 Minuten ist die Ampel auf https://reha-nachsorge-weserbergland.de/sozialdienste.html aktuell.
 
 **Gut zu wissen**
-- Ist der `Stand` älter als **7 Tage**, zeigt die Website automatisch den Hinweis „möglicherweise nicht aktuell – bitte anrufen“. Also lieber regelmäßig das Datum erneuern, auch wenn sich nichts ändert (Vorschlag: jeden Montag).
+- **Kein Datum pflegen:** Die Website zeigt automatisch „Unverändert seit …“ mit dem Datum der letzten Änderung.
+- **Intensivpflege-WG:** eigene Zeile `Intensivpflege-WG: gruen`. Optional `WG-Hinweis: 1 Platz frei ab 15.12.`
 - `Hinweis:` ist freiwillig, z. B. `Hinweis: Zwischen den Jahren bitte immer telefonisch anfragen.`
-- Neue Leistungsart? Einfach in jedem Gebiet eine Zeile ergänzen, z. B. `Intensivpflege: gelb` – die Tabelle bekommt automatisch eine neue Spalte.
-- Neues Gebiet? Einen neuen Block mit `[Gebietsname]` anlegen.
+- Neue Leistungsart? In jedem Gebiet eine Zeile ergänzen – die Tabelle bekommt automatisch eine neue Spalte. Neues Gebiet? Block mit `[Gebietsname]` anlegen.
 - Wer die Ampel pflegen darf: GitHub-Konto anlegen und unter *Settings → Collaborators* einladen (z. B. PDL und Stellvertretungen).
-- Jede Änderung wird mit Name und Uhrzeit gespeichert (*History*) – nachvollziehbar, wer wann was geändert hat.
+- Jede Änderung wird mit Name und Uhrzeit gespeichert (*History*).
 
 ---
 
