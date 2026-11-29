@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Für Sozialdienste – Reha-Nachsorge Weserbergland</title>
+<meta name="description" content="Für Sozialdienste der Reha-Kliniken: aktuelle Kapazitäts-Ampel, Case Management rund um die Uhr, Anmeldebogen und benötigte Unterlagen.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231C5A2D'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3EG%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="kopf">
+  <div class="wrap">
+    <a class="marke" href="index.html"><span class="kreis" aria-hidden="true">G</span><span><b>Gut zurück nach Hause</b><small>Reha-Nachsorge Weserbergland</small></span></a>
+    <nav class="nav" aria-label="Hauptmenü">
+      <a href="index.html">Für Patienten</a>
+      <a href="sozialdienste.html" aria-current="page">Für Sozialdienste</a>
+      <a href="#anmeldung">Anmeldung</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="anbieter">Für Sozialdienste und Entlassmanagement</span>
+    <h1>Entlassung planen – ein Anruf genügt.</h1>
+    <p class="unterzeile">Unser Case Management ist rund um die Uhr mit einer Pflegedienstleitung besetzt. Sie bekommen zeitnah eine verbindliche Zu- oder Absage – und wir starten am Entlassungstag.</p>
+    <div class="knoepfe">
+      <a class="knopf voll" href="tel:+4955311273534">📞 Case Management 05531 / 127 35 34</a>
+      <a class="knopf rand" href="#ampel-bereich">Aktuelle Kapazität</a>
+    </div>
+  </div>
+</section>
+
+<section id="ampel-bereich" class="band-gruen">
+  <div class="wrap">
+    <h2>Kapazitäts-Ampel</h2>
+    <p>Freie Kapazität nach Gebiet und Leistungsart. Die Übersicht ersetzt nicht die verbindliche Zusage – die bekommen Sie im Case Management.</p>
+    <div class="ampel-box" id="ampel" aria-live="polite"><p class="leise">Übersicht wird geladen …</p></div>
+  </div>
+</section>
+
+<section id="anmeldung">
+  <div class="wrap">
+    <h2>Anmeldung</h2>
+    <div class="kontakt-raster">
+      <div class="karte">
+        <h3>1. Anrufen</h3>
+        <p>Kurz Bedarf, Wohnort und Entlassungstermin nennen.</p>
+        <a class="telefon-gross" href="tel:+4955311273534">05531 / 127 35 34</a>
+        <p class="leise">24 Stunden · nur für Entlassungen und Anmeldungen</p>
+      </div>
+      <div class="karte">
+        <h3>2. Anmeldebogen faxen</h3>
+        <p>Bitte ausgefüllt und mit den Unterlagen an:</p>
+        <p class="telefon-gross" style="font-size:1.6rem">Fax 05531 / 127 35 31</p>
+        <p id="pdf-link"><a class="knopf rand" href="downloads/anmeldebogen.pdf" download>Anmeldebogen (PDF)</a></p>
+      </div>
+      <div class="karte">
+        <h3>Was wir von Ihnen brauchen</h3>
+        <ul class="checkliste">
+          <li>Verordnung häusliche Krankenpflege</li>
+          <li>Entlassbrief</li>
+          <li>Medikationsplan</li>
+          <li>Wunddokumentation (falls Wunde)</li>
+          <li>Hilfsmittel-Verordnung (falls nötig)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="leise" style="margin-top:1.2rem">Aus Datenschutzgründen nehmen wir Patientendaten nicht über ein Online-Formular oder per unverschlüsselter E-Mail an – bitte Telefon oder Fax nutzen.</p>
+  </div>
+</section>
+
+<section class="band-dunkel">
+  <div class="wrap">
+    <h2>Warum Sie uns anfragen können – auch bei komplexen Fällen</h2>
+    <ul class="versprechen">
+      <li><strong>Behandlungspflege</strong>PEG, Port, Infusionen, Katheter, Tracheostoma, Drainagen</li>
+      <li><strong>Wundexpertise</strong>Wundexperten ICW® und eigene Wundversorgung</li>
+      <li><strong>Intensivpflege</strong>Außerklinische Intensivpflege mit eigener 24-h-WG</li>
+      <li><strong>Case Management</strong>Case Manager DGCC®, Pflegeberatung § 7a SGB XI</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <span>Reha-Nachsorge „Gut zurück nach Hause“ – ein Angebot von de Boer und Fachpflegedienst Weserbergland</span>
+    <nav aria-label="Rechtliches"><a href="index.html">Für Patienten</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+  </div>
+</footer>
+
+<script src="assets/ampel.js"></script>
+<script>
+  // PDF-Knopf nur zeigen, wenn die Datei hochgeladen ist
+  fetch('downloads/anmeldebogen.pdf', { method: 'HEAD' }).then(function (r) {
+    if (!r.ok) document.getElementById('pdf-link').innerHTML = '<span class="leise">Anmeldebogen gern auf Anfrage per Fax.</span>';
+  }).catch(function () {});
+</script>
+</body>
+</html>
