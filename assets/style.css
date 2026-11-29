@@ -59,7 +59,7 @@ section { padding: 3.5rem 0; }
 .anbieter { display: inline-block; background: var(--gruen-hell); color: var(--gruen); font-weight: 700; border-radius: 999px; padding: .3rem .9rem; font-size: .9rem; margin-bottom: 1.2rem; }
 
 .knoepfe { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
-.knopf { display: inline-flex; align-items: center; gap: .5rem; padding: .85rem 1.4rem; border-radius: 999px; text-decoration: none; font: 700 1rem "Nunito", sans-serif; }
+.knopf { white-space: nowrap; display: inline-flex; align-items: center; gap: .5rem; padding: .85rem 1.4rem; border-radius: 999px; text-decoration: none; font: 700 1rem "Nunito", sans-serif; }
 .knopf.voll { background: var(--gruen); color: #fff; }
 .knopf.rand { border: 2px solid var(--gruen); color: var(--gruen); background: #fff; }
 .knopf:hover { filter: brightness(1.08); }
@@ -88,7 +88,7 @@ section { padding: 3.5rem 0; }
 .orte { columns: 4 160px; column-gap: 1.5rem; list-style: none; padding: 0; margin: 0; font-size: .97rem; }
 
 /* Kontakt */
-.telefon-gross { font: 800 clamp(1.6rem, 4.5vw, 2.4rem) "Nunito", sans-serif; text-decoration: none; display: inline-block; }
+.telefon-gross { font: 800 clamp(1.45rem, 2.6vw, 1.85rem) "Nunito", sans-serif; text-decoration: none; display: inline-block; white-space: nowrap; }
 .kontakt-raster { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 address { font-style: normal; }
 
@@ -151,3 +151,4 @@ address { font-style: normal; }
 /* Logos im Fuß */
 .fuss-logos { display: flex; gap: 1.5rem; align-items: center; width: 100%; margin-bottom: .5rem; }
 .fuss-logos img { height: 48px; width: auto; }
+a[href^="tel:"] { white-space: nowrap; }
