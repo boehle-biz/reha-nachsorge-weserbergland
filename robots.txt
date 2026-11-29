@@ -1,0 +1,5 @@
+# Alle Suchmaschinen und KI-Assistenten sind willkommen
+User-agent: *
+Allow: /
+
+Sitemap: https://reha-nachsorge-weserbergland.de/sitemap.xml

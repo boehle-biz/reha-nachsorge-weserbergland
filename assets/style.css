@@ -138,3 +138,16 @@ address { font-style: normal; }
   .ampel-zelle .punkt { order: 2; margin: 0 .45rem 0 0; }
   .ampel-zelle > span:not(.punkt):not(.sr-only) { order: 3; min-width: 4.8rem; }
 }
+
+/* Häufige Fragen */
+.faq { display: grid; gap: .7rem; max-width: 52rem; }
+.faq details { background: #fff; border-radius: 16px; padding: .9rem 1.2rem; }
+.faq summary { cursor: pointer; font: 700 1.05rem "Nunito", sans-serif; color: var(--gruen); list-style: none; padding-right: 2rem; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 0; top: -.1rem; font-size: 1.4rem; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin: .7rem 0 0; }
+
+/* Logos im Fuß */
+.fuss-logos { display: flex; gap: 1.5rem; align-items: center; width: 100%; margin-bottom: .5rem; }
+.fuss-logos img { height: 48px; width: auto; }
