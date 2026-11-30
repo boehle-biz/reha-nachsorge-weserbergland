@@ -12,7 +12,7 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Reha-Nachsorge Weserbergland">
 <meta property="og:title" content="Reha-Nachsorge Weserbergland – Gut zurück nach Hause">
-<meta property="og:description" content="Pflege nach der Reha ab dem Entlassungstag – im Landkreis Holzminden und Weserbergland. Feste Ansprechperson, Case Management 24 h. De Boer & Fachpflegedienst Weserbergland.">
+<meta property="og:description" content="Grundpflege, Behandlungspflege, Hauswirtschaft und Betreuung nach der Reha – ab dem Entlassungstag, im Landkreis Holzminden und Weserbergland. Case Management 24 h.">
 <meta property="og:url" content="https://reha-nachsorge-weserbergland.de/">
 <meta property="og:image" content="https://reha-nachsorge-weserbergland.de/assets/og-bild.png">
 <meta property="og:image:width" content="1200">
@@ -42,7 +42,7 @@
     "Gut zurück nach Hause",
     "Reha-Nachsorge Holzminden"
    ],
-   "description": "Ambulante Pflege nach der Reha im Landkreis Holzminden und Weserbergland: Versorgung ab dem Entlassungstag, feste Ansprechperson, Case Management rund um die Uhr.",
+   "description": "Ambulante Pflege nach der Reha im Landkreis Holzminden und Weserbergland: Grundpflege, Behandlungspflege, Hauswirtschaft und Betreuung ab dem Entlassungstag. Keine Physio-, Ergotherapie oder Logopädie.",
    "url": "https://reha-nachsorge-weserbergland.de/",
    "logo": "https://reha-nachsorge-weserbergland.de/assets/logo-deboer.png",
    "image": "https://reha-nachsorge-weserbergland.de/assets/og-bild.png",
@@ -345,12 +345,12 @@
     "Entlassmanagement",
     "Überleitungspflege",
     "Wundversorgung ICW",
-    "Kinästhetik",
-    "Bobath",
     "Schmerzmanagement",
     "Psychiatrische Pflege",
     "Außerklinische Intensivpflege",
-    "Case Management DGCC"
+    "Case Management DGCC",
+    "Pflegekonzept Bobath",
+    "Pflegekonzept Kinästhetik"
    ],
    "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -367,42 +367,21 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Behandlungspflege"
+       "name": "Behandlungspflege (inkl. Wundversorgung)"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Wundversorgung"
+       "name": "Hauswirtschaft"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Medikamentengabe"
-      }
-     },
-     {
-      "@type": "Offer",
-      "itemOffered": {
-       "@type": "Service",
-       "name": "Mobilisation"
-      }
-     },
-     {
-      "@type": "Offer",
-      "itemOffered": {
-       "@type": "Service",
-       "name": "Psychiatrische Pflege"
-      }
-     },
-     {
-      "@type": "Offer",
-      "itemOffered": {
-       "@type": "Service",
-       "name": "Außerklinische Intensivpflege"
+       "name": "Betreuung"
       }
      },
      {
@@ -430,14 +409,14 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Organisation von Hilfsmitteln, Essen auf Rädern und Haushaltshilfe"
+       "name": "Außerklinische Intensivpflege in eigener 24-h-WG"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Hilfe beim Antrag auf Pflegegrad"
+       "name": "Organisation von Hilfsmitteln, Essen auf Rädern und Antrag auf Pflegegrad"
       }
      }
     ]
@@ -483,7 +462,15 @@
      "name": "Was ist Reha-Nachsorge?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Reha-Nachsorge heißt: Nach dem Aufenthalt in der Reha-Klinik werden Sie zu Hause von einem ambulanten Pflegedienst weiter versorgt – zum Beispiel bei der Körperpflege, mit Medikamenten, bei Wunden oder beim Wieder-sicher-Bewegen. Wir beginnen damit am Tag Ihrer Entlassung."
+      "text": "Reha-Nachsorge heißt: Nach dem Aufenthalt in der Reha-Klinik werden Sie zu Hause von unserem ambulanten Pflegedienst weiter versorgt – mit Grundpflege, Behandlungspflege, Hauswirtschaft und Betreuung. Wir beginnen damit am Tag Ihrer Entlassung."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Bieten Sie auch Physiotherapie oder Ergotherapie an?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nein. Wir sind ein Pflegedienst und bieten Grundpflege, Behandlungspflege, Hauswirtschaft und Betreuung an. Physiotherapie, Ergotherapie und Logopädie verordnet Ihre Ärztin oder Ihr Arzt; Sie erhalten sie bei einer Praxis Ihrer Wahl."
      }
     },
     {
@@ -539,7 +526,7 @@
  ]
 }
 </script>
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=5">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231C5A2D'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3EG%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -584,14 +571,18 @@
 
 <section id="leistungen">
   <div class="wrap">
-    <h2>Unsere Hilfe zu Hause</h2>
+    <h2>Das umfasst die Reha-Nachsorge</h2>
+    <p>Wir sind ein ambulanter Pflegedienst. Nach der Reha übernehmen wir zu Hause diese vier Bereiche:</p>
     <div class="raster">
-      <div class="karte"><div class="symbol" aria-hidden="true">🤝</div><h3>Pflege im Alltag</h3><p>Waschen, Anziehen, Essen – wir helfen dort, wo es nach der Reha noch nicht allein klappt.</p></div>
-      <div class="karte"><div class="symbol" aria-hidden="true">🩹</div><h3>Wunden und Medikamente</h3><p>Wundversorgung durch Pflegetherapeuten, Fachtherapeuten und Wundexperten nach ICW®, Spritzen, Medikamente, Verbände – fachlich sicher.</p></div>
-      <div class="karte"><div class="symbol" aria-hidden="true">🚶</div><h3>Wieder sicher bewegen</h3><p>Wir unterstützen Sie dabei, im eigenen Zuhause wieder sicher und selbstständig zu werden.</p></div>
-      <div class="karte"><div class="symbol" aria-hidden="true">💬</div><h3>Auch für die Seele</h3><p>Zeit zum Reden, Sorgen ernst nehmen – auch mit psychiatrischer Fachpflege.</p></div>
-      <div class="karte"><div class="symbol" aria-hidden="true">👨‍👩‍👧</div><h3>Angehörige stärken</h3><p>Wir beraten Ihre Familie und zeigen, wie sie gut helfen kann, ohne sich zu überfordern.</p></div>
-      <div class="karte"><div class="symbol" aria-hidden="true">📋</div><h3>Alles organisiert</h3><p>Hilfsmittel, Essen auf Rädern, Haushaltshilfe, Antrag auf Pflegegrad – wir kümmern uns.</p></div>
+      <div class="karte"><div class="symbol" aria-hidden="true">🤝</div><h3>Grundpflege</h3><p>Waschen, Anziehen, Hilfe beim Essen und Trinken, beim Aufstehen und Zubettgehen.</p></div>
+      <div class="karte"><div class="symbol" aria-hidden="true">🩹</div><h3>Behandlungspflege</h3><p>Medikamente, Spritzen, Verbände und Wundversorgung durch unsere Wundexperten – auf ärztliche Verordnung.</p></div>
+      <div class="karte"><div class="symbol" aria-hidden="true">🏠</div><h3>Hauswirtschaft</h3><p>Einkaufen, Wäsche, Aufräumen und Reinigen der Wohnung.</p></div>
+      <div class="karte"><div class="symbol" aria-hidden="true">💬</div><h3>Betreuung</h3><p>Gespräche, Begleitung und Unterstützung im Alltag – und Entlastung für Ihre Angehörigen.</p></div>
+    </div>
+    <p class="leise" style="margin-top:1.2rem">Außerdem organisieren wir für Sie Hilfsmittel, Essen auf Rädern und den Antrag auf einen Pflegegrad.</p>
+    <div class="abgrenzung">
+      <h3>Was wir nicht anbieten</h3>
+      <p>Physiotherapie, Ergotherapie, Logopädie und ärztliche Behandlung gehören nicht zu unserem Angebot. Diese Therapien verordnet Ihre Ärztin oder Ihr Arzt; Sie erhalten sie bei einer Praxis Ihrer Wahl.</p>
     </div>
   </div>
 </section>
@@ -620,14 +611,14 @@
 
 <section class="band-gruen">
   <div class="wrap">
-    <h2>Unsere Fachkompetenz</h2>
-    <p>Auch wenn die Versorgung anspruchsvoll ist, sind Sie bei uns in guten Händen.</p>
+    <h2>Qualifikationen unseres Pflegeteams</h2>
+    <p>Auch wenn die Versorgung anspruchsvoll ist, sind Sie bei uns in guten Händen. Diese Zusatzqualifikationen nutzen wir in der Pflege – es sind keine eigenen Therapieangebote.</p>
     <ul class="chips">
-      <li>Schmerzexpertise</li><li>Bobath</li><li>Kinästhetik</li>
+      <li>Schmerzexpertise</li><li>Pflegekonzept Bobath</li><li>Pflegekonzept Kinästhetik</li>
       <li>Psychiatrische Pflege</li><li>Außerklinische Intensivpflege (eigene 24-h-Intensiv-WG)</li>
       <li>Case Manager DGCC®</li><li>Pflegeberatung nach § 7a SGB XI</li>
     </ul>
-    <h3 style="margin-top:1.6rem">Wundexpertise</h3>
+    <h3 style="margin-top:1.6rem">Wundexpertise (pflegerische Weiterbildungen)</h3>
     <ul class="chips">
       <li>Pflegetherapeut Wunde ICW®</li><li>Fachtherapeuten Wunde ICW®</li><li>Wundexperten ICW®</li>
     </ul>
@@ -652,7 +643,8 @@
   <div class="wrap">
     <h2>Häufige Fragen</h2>
     <div class="faq">
-      <details><summary>Was ist Reha-Nachsorge?</summary><p>Reha-Nachsorge heißt: Nach dem Aufenthalt in der Reha-Klinik werden Sie zu Hause von einem ambulanten Pflegedienst weiter versorgt – zum Beispiel bei der Körperpflege, mit Medikamenten, bei Wunden oder beim Wieder-sicher-Bewegen. Wir beginnen damit am Tag Ihrer Entlassung.</p></details>
+      <details><summary>Was ist Reha-Nachsorge?</summary><p>Reha-Nachsorge heißt: Nach dem Aufenthalt in der Reha-Klinik werden Sie zu Hause von unserem ambulanten Pflegedienst weiter versorgt – mit Grundpflege, Behandlungspflege, Hauswirtschaft und Betreuung. Wir beginnen damit am Tag Ihrer Entlassung.</p></details>
+      <details><summary>Bieten Sie auch Physiotherapie oder Ergotherapie an?</summary><p>Nein. Wir sind ein Pflegedienst und bieten Grundpflege, Behandlungspflege, Hauswirtschaft und Betreuung an. Physiotherapie, Ergotherapie und Logopädie verordnet Ihre Ärztin oder Ihr Arzt; Sie erhalten sie bei einer Praxis Ihrer Wahl.</p></details>
       <details><summary>Wie melde ich mich an?</summary><p>Sagen Sie dem Sozialdienst Ihrer Reha-Klinik, dass Sie von uns versorgt werden möchten. Sie haben die freie Wahl Ihres Pflegedienstes. Der Sozialdienst oder Ihre Familie kann uns auch direkt im Case Management anrufen: 05531 / 127 35 34.</p></details>
       <details><summary>Wer bezahlt die Pflege nach der Reha?</summary><p>Meist die Krankenkasse auf ärztliche Verordnung (häusliche Krankenpflege); dabei kann eine gesetzliche Zuzahlung anfallen. Mit Pflegegrad übernimmt die Pflegekasse weitere Leistungen. Unsere Beratung ist kostenlos.</p></details>
       <details><summary>Ich habe noch keinen Pflegegrad – geht das trotzdem?</summary><p>Ja. Viele Leistungen nach der Reha laufen über die Krankenkasse. Wenn ein Pflegegrad sinnvoll ist, helfen wir Ihnen beim Antrag.</p></details>

@@ -172,3 +172,8 @@ body { padding-bottom: 88px; }
   .anruf-knopf { left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); justify-content: center; }
 }
 @media print { .anruf-knopf { display: none; } body { padding-bottom: 0; } }
+
+/* Abgrenzung */
+.abgrenzung { margin-top: 1.6rem; background: var(--pfirsich); border-radius: var(--radius); padding: 1.2rem 1.4rem; }
+.abgrenzung h3 { margin-bottom: .4rem; }
+.abgrenzung p { margin: 0; }

@@ -23,14 +23,17 @@ WG-Hinweis:
 [Bevern / Holzminden]
 Grundpflege: gruen
 Behandlungspflege: gruen
-Wundversorgung: gruen
+Hauswirtschaft: gruen
+Betreuung: gruen
 
 [Bodenwerder / Halle]
 Grundpflege: gruen
 Behandlungspflege: gruen
-Wundversorgung: gruen
+Hauswirtschaft: gruen
+Betreuung: gruen
 
 [Stadtoldendorf / Eschershausen]
 Grundpflege: gruen
 Behandlungspflege: gruen
-Wundversorgung: gruen
+Hauswirtschaft: gruen
+Betreuung: gruen
