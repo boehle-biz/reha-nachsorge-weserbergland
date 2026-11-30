@@ -31,6 +31,19 @@ Fehlt die Datei, zeigt die Seite automatisch „Anmeldebogen gern auf Anfrage pe
 
 ---
 
+## 💬 Info-Assistent (Chatbot)
+
+Läuft komplett im Browser – keine KI, kein Server, keine Speicherung, keine Kosten. Er fragt keine Gesundheits- oder Kontaktdaten ab und verweist bei Konkretem auf das Case Management.
+
+- Texte pflegen: `assets/chatbot.js`, Abschnitt „Wissensbasis“ (`THEMEN`).
+- Auf anderen Websites (z. B. deboer-pflegedienst.de) einbinden – diese Zeile vor `</body>` einfügen:
+
+```html
+<script src="https://reha-nachsorge-weserbergland.de/assets/chatbot.js" defer></script>
+```
+
+---
+
 ## ⚙️ Einmalige Einrichtung
 
 **GitHub Pages einschalten**
