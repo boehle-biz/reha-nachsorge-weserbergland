@@ -1,6 +1,6 @@
 # reha-nachsorge-weserbergland.de
 
-Website der Reha-Nachsorge **„Gut zurück nach Hause“** – ein Angebot von de Boer und Fachpflegedienst Weserbergland.
+Website der Reha-Nachsorge **„Gut zurück nach Hause“** – ein Angebot von deBoer und Fachpflegedienst Weserbergland.
 Reine HTML-Seite, gehostet kostenlos über GitHub Pages. Kein CMS, keine Cookies, kein Tracking.
 
 ---

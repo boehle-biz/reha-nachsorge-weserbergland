@@ -37,7 +37,7 @@
     { id: 'sozialdienst', knopf: 'Für Sozialdienste', worte: ['unterlagen','verordnung','anmeldebogen','formular','fax','entlassbrief','medikationsplan','pdf'],
       text: 'Für die Anmeldung brauchen wir: Verordnung häusliche Krankenpflege, Entlassbrief, Medikationsplan, ggf. Wunddokumentation und Hilfsmittel-Verordnung.<br><br>Den <a href="' + BASIS + 'downloads/anmeldebogen.pdf" target="_blank" rel="noopener">Anmeldebogen (PDF)</a> bitte ausgefüllt an Fax <b>' + FAX + '</b>. Patientendaten bitte nicht per E-Mail.' },
     { id: 'wer', knopf: 'Wer steckt dahinter?', worte: ['wer seid','wer sind','de boer','fachpflegedienst','firma','träger','adresse','kontakt','e-mail','mail','telefon','nummer'],
-      text: '„Gut zurück nach Hause“ ist ein Angebot von:<br><b>de Boer – Ihre Ambulante Krankenpflege</b>, Holzmindener Str. 1, 37639 Bevern, Tel. 05531 / 127 35 30<br><b>Fachpflegedienst Weserbergland</b>, Große Str. 45, 37619 Bodenwerder, Tel. 05533 / 93150<br><br>Für Entlassungen und Anmeldungen: Case Management <a href="' + TEL_LINK + '"><b>' + TEL + '</b></a>' }
+      text: '„Gut zurück nach Hause“ ist ein Angebot von:<br><b>deBoer – Ihre Ambulante Krankenpflege</b>, Holzmindener Str. 1, 37639 Bevern, Tel. 05531 / 127 35 30<br><b>Fachpflegedienst Weserbergland</b>, Große Str. 45, 37619 Bodenwerder, Tel. 05533 / 93150<br><br>Für Entlassungen und Anmeldungen: Case Management <a href="' + TEL_LINK + '"><b>' + TEL + '</b></a>' }
   ];
 
   // Hinweise auf Gesundheits- oder persönliche Daten -> nicht verarbeiten, sondern auf Anruf verweisen
