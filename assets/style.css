@@ -179,3 +179,10 @@ body { padding-bottom: 88px; }
 .abgrenzung h3 { margin-bottom: .4rem; }
 .abgrenzung p { margin: 0; }
 .kontakt-raster .knopf { white-space: normal; text-align: center; max-width: 100%; }
+
+/* Prüfung 03.12.: schmale Handys */
+h1, h2 { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+@media (max-width: 420px) {
+  .knopf { white-space: normal; text-align: center; justify-content: center; }
+  .knoepfe .knopf { width: 100%; }
+}
